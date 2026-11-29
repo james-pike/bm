@@ -197,7 +197,7 @@ function brandOf(p: Product): string | null {
   if (BRAND_BY_SKU[p.sku]) return BRAND_BY_SKU[p.sku];
   // Good Catch garments are Carhartt; the FR line is Atlas Guardian.
   if (isGoodCatchProduct(p as PortalTagged)) return "Carhartt";
-  if (isElectricalProduct(p as PortalTagged)) return "Atlas";
+  if (isElectricalProduct(p as PortalTagged)) return "Atlas Guardian";
   const n = p.name.toLowerCase();
   for (const b of BRAND_LIST) if (n.includes(b.toLowerCase())) return b;
   return null;
