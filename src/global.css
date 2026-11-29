@@ -20687,17 +20687,7 @@ html body .product-card:not(:has(.product-card__price)) .product-card__price-gro
 @media (prefers-reduced-motion: reduce) {
   .order-confirm__brandmark { animation: none; opacity: 0.9; transform: translate(-50%, -50%); }
 }
-html body:not(#cm) .home-catalog__tabs,
-html body:not(#cm) .home-catalog__header,
-html body:not(#cm) .pdp-breadcrumb,
-html body:not(#cm) .pdp-sidebar,
-html body:not(#cm) .nav-drawer,
-html body:not(#cm) .nav-drawer__header,
-html body:not(#cm) .nav-drawer__links,
-html body:not(#cm) .nav-drawer__link,
-html body:not(#cm) .cart-drawer__back-btn,
-html body:not(#cm) .cart-table thead,
-html body:not(#cm) .cart-table thead tr { background: #f2f2f2 !important; }
+html body:not(#cm) .cart-drawer__back-btn { background: #f2f2f2 !important; }
 .order-confirm__badge { overflow: visible; }
 .order-confirm__brandmark { width: 74%; }
 .order-confirm__check {
