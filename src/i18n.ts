@@ -272,10 +272,10 @@ const translations = {
   "cart.requiredfields": { en: "* required", fr: "* requis" },
 
   // Order confirmation
-  "order.title": { en: "Thank you for your order!", fr: "Merci pour votre commande!" },
+  "order.title": { en: "Order Submitted!", fr: "Commande envoyée!" },
   "order.text": {
-    en: "Your order has been sent for processing and you will receive an order confirmation email.",
-    fr: "Votre commande a été envoyée pour traitement et vous recevrez un courriel de confirmation de commande.",
+    en: "Thank you for your order! It has been sent for processing and you will receive a confirmation email.",
+    fr: "Merci pour votre commande! Elle a été envoyée pour traitement et vous recevrez un courriel de confirmation.",
   },
   "order.continue": { en: "Home", fr: "Accueil" },
 

@@ -560,10 +560,10 @@ export default component$(() => {
               <img class="order-confirm__brandmark order-confirm__brandmark--bm" src="/bm-logo-white.webp" alt="" width="1565" height="775" />
               <svg class="order-confirm__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
             </div>
-            <h2 class="order-confirm__title">{t("order.title", locale.value)}</h2>
-            {orderNum.value && (
-              <p class="order-confirm__order">{locale.value === "fr" ? "Commande" : "Order"} #{orderNum.value}</p>
-            )}
+            {/* As CM: the order number as the title ("Order #BM-12"), then one sentence. */}
+            <h2 class="order-confirm__title">
+              {orderNum.value ? `${locale.value === "fr" ? "Commande" : "Order"} #${orderNum.value}` : t("order.title", locale.value)}
+            </h2>
             <p class="order-confirm__text">{t("order.text", locale.value)}</p>
             {/* Plain <a> (full page load) so the app re-mounts and every signal
                 (cart, this modal flag) resets cleanly. */}
